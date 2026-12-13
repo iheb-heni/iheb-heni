@@ -2,13 +2,15 @@
 
 # Iheb Heni
 
-### Full-Stack Developer — Laravel & Vue.js — AI Enthusiast
+### Software Engineer · Full-Stack Developer · AI-Powered Web Applications
 
-<a href="https://ihebheni.infinityfreeapp.com"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/iheb-heni/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/iheb-heni"><img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" /></a>
+Laravel · Vue.js · Python · Docker · LLM / RAG
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=6E56CF&center=true&vCenter=true&width=600&lines=Building+modern+web+applications;Laravel+%2B+Vue.js+developer;Exploring+AI+%26+Data+Science;Turning+ideas+into+real+products" />
+Tunis, Tunisia · Available immediately
+
+<a href="https://ihebheni.infinityfreeapp.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/iheb-heni/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ihebheni013@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -16,35 +18,55 @@
 
 ## About
 
-Full-Stack Developer focused on building reliable, scalable, modern web applications. Core ecosystem is **Laravel + Vue.js**, with ongoing work in AI, data science, DevOps, and cloud infrastructure.
+Software Engineer with 2+ years of professional experience turning business needs into reliable, production-ready web applications. I own projects end to end: requirements, architecture, development, deployment and maintenance. I have delivered 45+ projects as a freelancer across e-commerce, e-learning, HR and SaaS.
 
-Interested in complete products — database architecture, APIs, interfaces, deployment, and AI-driven features.
+I hold a Professional Master's Degree in Intelligent Web Applications (2026) and integrate AI into real products: local LLMs (Ollama), RAG pipelines and TensorFlow/Keras models. I work in Agile/Scrum teams and adapt comfortably to traditional delivery methods.
 
 <br>
 
-## Stack
+## Experience
+
+| Period | Role | Company |
+| :-- | :-- | :-- |
+| 09/2025 – Present | Freelance Full Stack Developer | Remote |
+| 02/2026 – 07/2026 | Software Engineer, Master's Thesis (multi-tenant HR SaaS with AI) | Anterlab, Tunis |
+| 06/2025 – 08/2025 | Full Stack Developer (PHP / Laravel / Vue.js) | 7digital, Tunis |
+| 06/2024 – 06/2025 | Software Developer, Product | Anterlab, Tunis |
+
+<br>
+
+## Tech Stack
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="25%">
 
 **Frontend**
-<br>
-<img src="https://skillicons.dev/icons?i=vue,js,html,css,tailwind,vite" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=vue,js,ts,html,css,tailwind,vite" alt="Frontend stack" />
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="25%">
 
 **Backend**
-<br>
-<img src="https://skillicons.dev/icons?i=php,laravel,python,flask,django,mysql,postgres" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=php,laravel,python,flask,django,nodejs" alt="Backend stack" />
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="25%">
 
-**Tools**
+**Data & AI**
+<br><br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,tensorflow" alt="Data and AI stack" />
 <br>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,nginx" />
+Ollama · RAG · LLM integration
+
+</td>
+<td valign="top" width="25%">
+
+**DevOps & Tools**
+<br><br>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,nginx,linux,git,github" alt="DevOps and tools" />
 
 </td>
 </tr>
@@ -52,22 +74,22 @@ Interested in complete products — database architecture, APIs, interfaces, dep
 
 <br>
 
-## Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### EntreprisePluse
-Intelligent HR management SaaS — companies, employees, permissions, attendance, leave management, dashboards, AI features.
+Multi-tenant HR intelligence SaaS covering employees, attendance, leave, contracts, training, evaluations and recruitment. Built as a 3-service architecture with a local LLM, RAG pipeline and real-time messaging.
 
-`Laravel 12` `Vue 3` `Vite` `JWT` `MySQL` `AI` `Stripe` `Docker`
+`Laravel` `Vue 3` `Flask` `Ollama` `RAG` `MySQL` `Stripe` `Pusher` `Jenkins` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
 ### SmartSeason
-Seasonal recruitment campaign platform with employee, attendance, and HR workflows, enhanced with AI.
+Seasonal recruitment campaign platform with employee, attendance and HR workflows, enhanced with AI.
 
 `Laravel` `Vue.js` `Flask` `MySQL` `Pusher` `Ollama`
 
@@ -76,58 +98,72 @@ Seasonal recruitment campaign platform with employee, attendance, and HR workflo
 <tr>
 <td width="50%" valign="top">
 
-### Discipline Dashboard
-Chrome new-tab productivity dashboard — habits, tasks, streaks, statistics, dark mode, local storage, no account required.
+### TounsiGo
+Taxi booking and carpooling platform with real-time tracking, authentication, interactive maps and user–driver communication.
 
-`JavaScript` `Chrome Extension API` `Chart.js`
-<br>
-[Source →](https://github.com/iheb-heni/discipline-dashboard)
+`Laravel` `Blade` `MySQL` `Firebase` `Pusher` `Google Maps API`
 
 </td>
 <td width="50%" valign="top">
 
-### TounsiGo
-Taxi ordering and tracking platform with real-time tracking, auth, maps, and user–driver communication.
+### Emotion Detector
+Full-stack AI application for real-time facial emotion recognition using a CNN trained on FER2013, with image upload and webcam detection.
 
-`Laravel` `Blade` `MySQL` `Firebase` `Pusher` `Google Maps API`
+`TensorFlow` `Flask` `Next.js` `Docker Compose`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Discipline Dashboard
+Chrome new-tab extension for tracking habits, tasks, streaks and statistics. Dark mode, local storage, no account required.
+
+`JavaScript` `Chrome Extension API` `Chart.js`
+<br>
+[Source code](https://github.com/iheb-heni/discipline-dashboard)
+
+</td>
+<td width="50%" valign="top">
+
+### Native PHP MVC Framework
+Lightweight framework with a custom mini ORM, authentication, CSRF protection, validation, logging and modular routing.
+
+`PHP` `MVC` `PDO`
 
 </td>
 </tr>
 </table>
 
+**Client work in production:**
+[Somaa Store](https://www.somaastore.com/) · [Sublimia](https://www.sublimia.tn/) · [MindBridge Education](https://mindbridge-education.tn/) · [ArtisanExpert](https://artisanexpert.shop/)
+
 <br>
 
-## GitHub Stats
+## Education & Certifications
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iheb-heni&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iheb-heni&layout=compact&hide_border=true&theme=github_dark" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iheb-heni&theme=github-dark-blue&hide_border=true" />
-
-<img src="https://raw.githubusercontent.com/iheb-heni/iheb-heni/output/github-contribution-grid-snake.svg" />
-
-</div>
+- **Professional Master's Degree in Intelligent Web Applications**, ISI Kef, University of Jendouba (2024 – 2026)
+- **Bachelor's Degree in Computer Science and Multimedia**, ISI Kef, University of Jendouba (2021 – 2024)
+- Deep Learning certificate, CDOSS
 
 <br>
 
 ## Currently Exploring
 
-- Advanced Laravel architecture
-- Modern Vue.js applications
-- Artificial intelligence and LLMs
-- Data science and machine learning
-- Docker, DevOps, and cloud deployment
-- API security and scalable systems
+- Production-grade LLM and RAG architectures
+- Scalable Laravel architecture and API security
+- CI/CD, containerization and cloud deployment
 
 <br>
 
 <div align="center">
 
-**Build it. Understand it. Improve it. Share it.**
+### Let's work together
 
-<a href="https://www.linkedin.com/in/iheb-heni/"><img src="https://img.shields.io/badge/Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://ihebheni.infinityfreeapp.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
+I am open to full-time roles, freelance projects and collaborations.
+
+<a href="mailto:ihebheni013@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/iheb-heni/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ihebheni.infinityfreeapp.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 </div>
